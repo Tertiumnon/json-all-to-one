@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="84" height="84" alt="">
+
 # JSON All to One
 
 CLI that concatenates several JSON files from a directory into one file, optionally wrapped under a key.
