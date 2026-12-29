@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">JSON All to One</title>
+  <path fill="#10233B" d="M104 0H408Q512 0 512 104V408Q512 512 408 512H104Q0 512 0 408V104Q0 0 104 0Z"/>
+  <path fill="none" stroke="#F5F9FF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"
+        d="M169 96C127 96 118 118 118 154V195C118 233 101 249 70 256C101 263 118 279 118 317V358C118 394 127 416 169 416
+           M343 96C385 96 394 118 394 154V195C394 233 411 249 442 256C411 263 394 279 394 317V358C394 394 385 416 343 416"/>
+  <path fill="none" stroke="#57E3C3" stroke-width="20" stroke-linecap="round"
+        d="M187 167C266 167 229 256 294 256M187 345C266 345 229 256 294 256M187 256H294"/>
+  <circle fill="#57E3C3" cx="187" cy="167" r="22"/>
+  <circle fill="#57E3C3" cx="187" cy="256" r="22"/>
+  <circle fill="#57E3C3" cx="187" cy="345" r="22"/>
+  <path fill="#FFBB5C" d="M305 221H341Q358 221 358 238V274Q358 291 341 291H305Q288 291 288 274V238Q288 221 305 221Z"/>
+</svg>
